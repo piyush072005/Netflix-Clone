@@ -1,4 +1,19 @@
 .title-nav{
-    height: 100px;
-    width: 150px;
+    position: relative;
+    display: flex;
+    align-items: left;
+    height: auto;
+    width: 400px;
+    top: 20px;
+    left: 110px;
 }
+.netflix-logo{
+    position: absolute;
+    height: 50px;
+    width: 100px;
+}
+.profile-button{
+    position: absolute;
+    right: 20px;
+}
+.nav-2  
